@@ -1,0 +1,122 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.chess.game"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.BLUETOOTH" />
+11-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:5:5-68
+11-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:5:22-65
+12    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+12-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:6:5-74
+12-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:6:22-71
+13    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+13-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:7:22-76
+14    <!-- Android 12+ permissions -->
+15    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+15-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:9:5-73
+15-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:9:22-70
+16    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+16-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:10:5-76
+16-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:10:22-73
+17    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+17-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:11:5-78
+17-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:11:22-75
+18
+19    <permission
+19-->[androidx.core:core:1.9.0] C:\Users\HMH\.gradle\caches\8.9\transforms\c5de34b7964143a69bc267aa510b2bde\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+20        android:name="com.chess.game.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+20-->[androidx.core:core:1.9.0] C:\Users\HMH\.gradle\caches\8.9\transforms\c5de34b7964143a69bc267aa510b2bde\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+21        android:protectionLevel="signature" />
+21-->[androidx.core:core:1.9.0] C:\Users\HMH\.gradle\caches\8.9\transforms\c5de34b7964143a69bc267aa510b2bde\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+22
+23    <uses-permission android:name="com.chess.game.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+23-->[androidx.core:core:1.9.0] C:\Users\HMH\.gradle\caches\8.9\transforms\c5de34b7964143a69bc267aa510b2bde\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.9.0] C:\Users\HMH\.gradle\caches\8.9\transforms\c5de34b7964143a69bc267aa510b2bde\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+24
+25    <application
+25-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:13:5-33:19
+26        android:allowBackup="true"
+26-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:14:9-35
+27        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+27-->[androidx.core:core:1.9.0] C:\Users\HMH\.gradle\caches\8.9\transforms\c5de34b7964143a69bc267aa510b2bde\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+28        android:debuggable="true"
+29        android:extractNativeLibs="true"
+30        android:icon="@mipmap/ic_launcher"
+30-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:15:9-43
+31        android:label="@string/app_name"
+31-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:16:9-41
+32        android:roundIcon="@mipmap/ic_launcher_round"
+32-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:17:9-54
+33        android:supportsRtl="true"
+33-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:18:9-35
+34        android:testOnly="true"
+35        android:theme="@style/Theme.ChessGame" >
+35-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:19:9-47
+36        <activity
+36-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:20:9-29:20
+37            android:name="com.chess.game.MainActivity"
+37-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:21:13-41
+38            android:exported="true"
+38-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:23:13-36
+39            android:screenOrientation="portrait" >
+39-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:22:13-49
+40            <intent-filter>
+40-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:24:13-28:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:25:17-69
+41-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:25:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:27:17-77
+43-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:27:27-74
+44            </intent-filter>
+45        </activity>
+46        <activity
+46-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:30:9-87
+47            android:name="com.chess.game.GameActivity"
+47-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:30:19-47
+48            android:screenOrientation="portrait" />
+48-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:30:48-84
+49        <activity
+49-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:31:9-91
+50            android:name="com.chess.game.SettingsActivity"
+50-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:31:19-51
+51            android:screenOrientation="portrait" />
+51-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:31:52-88
+52        <activity
+52-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:32:9-90
+53            android:name="com.chess.game.ProfileActivity"
+53-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:32:19-50
+54            android:screenOrientation="portrait" />
+54-->C:\Users\HMH\Desktop\HMH\chessAPK\app\src\main\AndroidManifest.xml:32:51-87
+55
+56        <provider
+56-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HMH\.gradle\caches\8.9\transforms\ec6944884f33d422e7423ad771bef303\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+57            android:name="androidx.startup.InitializationProvider"
+57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HMH\.gradle\caches\8.9\transforms\ec6944884f33d422e7423ad771bef303\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+58            android:authorities="com.chess.game.androidx-startup"
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HMH\.gradle\caches\8.9\transforms\ec6944884f33d422e7423ad771bef303\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+59            android:exported="false" >
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HMH\.gradle\caches\8.9\transforms\ec6944884f33d422e7423ad771bef303\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+60            <meta-data
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HMH\.gradle\caches\8.9\transforms\ec6944884f33d422e7423ad771bef303\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+61                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HMH\.gradle\caches\8.9\transforms\ec6944884f33d422e7423ad771bef303\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+62                android:value="androidx.startup" />
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\HMH\.gradle\caches\8.9\transforms\ec6944884f33d422e7423ad771bef303\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+63            <meta-data
+63-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\HMH\.gradle\caches\8.9\transforms\12c54f0b64be724c70f1e16bc8a2c8e4\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+64                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+64-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\HMH\.gradle\caches\8.9\transforms\12c54f0b64be724c70f1e16bc8a2c8e4\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+65                android:value="androidx.startup" />
+65-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\HMH\.gradle\caches\8.9\transforms\12c54f0b64be724c70f1e16bc8a2c8e4\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+66        </provider>
+67    </application>
+68
+69</manifest>
